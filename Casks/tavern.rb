@@ -1,5 +1,5 @@
 cask "tavern" do
-  version "0.1.67"
+  version "0.1.69"
 
   name "Tavern"
   desc "Modern Homebrew client built with Python and GTK 4"
@@ -16,7 +16,7 @@ cask "tavern" do
   end
 
   on_macos do
-    sha256 "348fd43051488c808953508f1d6885d390f92017a4737b61d6668d993b5f6f89"
+    sha256 "4a5ba6e7c0b8fb865e9d86d99618711d5a588f1f072230eae109adc049734cd3"
     url "https://github.com/tuna-os/Tavern/releases/download/v#{version}/Tavern-macOS.zip"
 
     app "Tavern.app"
@@ -29,7 +29,7 @@ cask "tavern" do
   end
 
   on_linux do
-    sha256 "858e5c3a6662612f5d7be2328b171d14ac824db194824338c0cf6e8e1fbbb0ca"
+    sha256 "ac19552d0b634efb9f18c13746e2c9fee6fee55e59d0ae31007c8b59f7187fda"
     url "https://github.com/tuna-os/Tavern/releases/download/v#{version}/Tavern-Linux.AppImage"
 
     # The extracted AppImage bundles its own GTK4 but ships only the Adw
